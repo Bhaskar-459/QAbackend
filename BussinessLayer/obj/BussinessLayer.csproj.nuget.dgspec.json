@@ -1,0 +1,223 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\BussinessLayer\\BussinessLayer.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\BussinessLayer\\BussinessLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\BussinessLayer\\BussinessLayer.csproj",
+        "projectName": "BussinessLayer",
+        "projectPath": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\BussinessLayer\\BussinessLayer.csproj",
+        "packagesPath": "C:\\Users\\Bhaskar.Mantri\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\BussinessLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Bhaskar.Mantri\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\DataAccessLayer\\DataAccessLayer.csproj": {
+                "projectPath": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\DataAccessLayer\\DataAccessLayer.csproj"
+              },
+              "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\Shared\\Shared.csproj": {
+                "projectPath": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\Shared\\Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.411/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\DataAccessLayer\\DataAccessLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\DataAccessLayer\\DataAccessLayer.csproj",
+        "projectName": "DataAccessLayer",
+        "projectPath": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\DataAccessLayer\\DataAccessLayer.csproj",
+        "packagesPath": "C:\\Users\\Bhaskar.Mantri\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\DataAccessLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Bhaskar.Mantri\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\Shared\\Shared.csproj": {
+                "projectPath": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\Shared\\Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.411/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\Shared\\Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\Shared\\Shared.csproj",
+        "projectName": "Shared",
+        "projectPath": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\Shared\\Shared.csproj",
+        "packagesPath": "C:\\Users\\Bhaskar.Mantri\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Bhaskar.Mantri\\OneDrive - Paltech Consulting Private Limited\\Desktop\\Backend\\QA_Assignment\\Backend\\Shared\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Bhaskar.Mantri\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.411/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
